@@ -1,0 +1,22 @@
+From: Alexander Mikhaylenko <alexm@gnome.org>
+Date: Sun, 21 Nov 2021 17:49:51 +0500
+Subject: meson: Bump libhandy version
+
+(cherry picked from commit f52be1416a1b22db759d3e6e93c4778eff0f8d71)
+---
+ meson.build | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/meson.build b/meson.build
+index 50d854f..3f2f393 100644
+--- a/meson.build
++++ b/meson.build
+@@ -31,7 +31,7 @@ gnome_screenshot_schemadir = join_paths(gnome_screenshot_datadir, 'glib-2.0', 's
+ 
+ glib_req_version = '>= 2.35.1'
+ gtk_req_version = '>= 3.12.0'
+-libhandy_req_version = '>= 0.90.0'
++libhandy_req_version = '>= 1.5.0'
+ 
+ mathlib_dep = cc.find_library('m', required: false)
+ x11_dep = dependency('x11', required: get_option ('x11'))
