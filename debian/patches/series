@@ -2,3 +2,4 @@ meson-remove-extraneous-positional-argument.patch
 application-Set-color-scheme-to-prefer-dark.patch
 meson-Bump-libhandy-version.patch
 gooroom-change-save-dialog-title.patch
+gooroom-fix-dialog-cheese-flash-window.patch
