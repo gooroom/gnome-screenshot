@@ -1,0 +1,19 @@
+diff --git a/src/screenshot-application.c b/src/screenshot-application.c
+index f7f5022..84394b9 100644
+--- a/src/screenshot-application.c
++++ b/src/screenshot-application.c
+@@ -375,6 +375,14 @@ screenshot_back (ScreenshotApplication *self)
+ {
+   screenshot_close_interactive_dialog (self);
+   screenshot_show_interactive_dialog (self);
++
++  g_clear_object (&self->screenshot);
++  g_free (self->icc_profile_base64);
++  g_free (self->save_uri);
++
++  self->screenshot = NULL;
++  self->icc_profile_base64 = NULL;
++  self->save_uri = NULL;
+ }
+ 
+ static void
