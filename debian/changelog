@@ -1,3 +1,17 @@
+gnome-screenshot (41.0-2+grm4u1) unstable; urgency=medium
+
+  [ jongkyung.woo ]
+  * [8ffd5b8e] Rebuild on gooroom-4.0
+
+  [ boyeon.choi ]
+  * [003eb813] 파일저장 대화상자의 타이틀 변경
+  * [96ad3f14] [Bug:2412] Fixed the error of deleting the cheese flash window
+  * [4e2d4e25] Fixed memory leak
+  * [6b6c80d7] [Bug:3138]Shows interaction dialog after save
+  * [aca3cf3d] [Bug:4375] Made help menu flexible
+
+ -- Gooroom Autobuilder <jenkins@gooroom.kr>  Sat, 09 Mar 2024 16:47:36 +0900
+
 gnome-screenshot (41.0-2) unstable; urgency=medium
 
   * Cherry-pick patch to fix build with latest meson (Closes: #1005567)
