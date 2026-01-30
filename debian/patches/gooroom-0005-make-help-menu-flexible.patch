@@ -1,0 +1,34 @@
+Index: gnome-screenshot.git/src/screenshot-application.c
+===================================================================
+--- gnome-screenshot.git.orig/src/screenshot-application.c
++++ gnome-screenshot.git/src/screenshot-application.c
+@@ -811,9 +811,12 @@ action_window_shot (GSimpleAction *actio
+   screenshot_start (self);
+ }
+ 
++static GActionEntry help_action_entry[] = {
++  { "help", action_help, NULL, NULL, NULL },
++};
++
+ static GActionEntry action_entries[] = {
+   { "about", action_about, NULL, NULL, NULL },
+-  { "help", action_help, NULL, NULL, NULL },
+   { "quit", action_quit, NULL, NULL, NULL },
+   { "screen-shot", action_screen_shot, NULL, NULL, NULL },
+   { "window-shot", action_window_shot, NULL, NULL, NULL }
+@@ -840,7 +843,14 @@ screenshot_application_startup (GApplica
+   g_action_map_add_action_entries (G_ACTION_MAP (self), action_entries,
+                                    G_N_ELEMENTS (action_entries), self);
+ 
+-  gtk_application_set_accels_for_action (GTK_APPLICATION (self), "app.help", help_accels);
++  /* Only add help action and accelerator if yelp is available */
++  if (g_file_test ("/usr/bin/yelp", G_FILE_TEST_EXISTS))
++    {
++      g_action_map_add_action_entries (G_ACTION_MAP (self), help_action_entry,
++                                       G_N_ELEMENTS (help_action_entry), self);
++      gtk_application_set_accels_for_action (GTK_APPLICATION (self), "app.help", help_accels);
++    }
++
+   gtk_application_set_accels_for_action (GTK_APPLICATION (self), "app.quit", quit_accels);
+ }
+ 

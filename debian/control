@@ -1,8 +1,8 @@
 Source: gnome-screenshot
 Section: gnome
 Priority: optional
-Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
-Uploaders: Jeremy Bícha <jbicha@ubuntu.com>
+Maintainer: Gooroom <gooroom@gooroom.kr>
+XSBC-Original-Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
 Build-Depends: appstream,
                debhelper-compat (= 13),
                libglib2.0-dev (>= 2.35.1),
@@ -14,8 +14,8 @@ Build-Depends: appstream,
                meson (>= 0.50)
 Standards-Version: 4.7.0
 Rules-Requires-Root: no
-Vcs-Browser: https://salsa.debian.org/gnome-team/gnome-screenshot
-Vcs-Git: https://salsa.debian.org/gnome-team/gnome-screenshot.git
+Vcs-Browser: https://github.com/gooroom/gnome-screenshot
+Vcs-Git: https://github.com/gooroom/gnome-screenshot.git
 Homepage: https://wiki.gnome.org/Apps/Attic/GnomeUtils
 
 Package: gnome-screenshot

@@ -1,3 +1,15 @@
+gnome-screenshot (41.0-3+grm5~alpha1) gooroom-5.0-unstable; urgency=medium
+
+  * local package: Rebased on gooroom-5.0 (Debian Trixie)
+  * Applied Gooroom patches from gooroom-4.0:
+    - gooroom-0001-change-save-dialog-title.patch
+    - gooroom-0002-fix-dialog-cheese-flash-window.patch
+    - gooroom-0003-fixed-memory-leak.patch
+    - gooroom-0004-show-interaction-dialog-after-save.patch
+    - gooroom-0005-make-help-menu-flexible.patch (rewritten)
+
+ -- jongkyung.woo <jkwoo@gooroom.kr>  Thu, 30 Jan 2026 13:10:00 +0900
+
 gnome-screenshot (41.0-3) unstable; urgency=medium
 
   [ Debian Janitor ]
